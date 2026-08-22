@@ -1,0 +1,7 @@
+{
+  "name": "AstroNexus",
+  "description": "Global Student Astronomy Research Network connecting ambitious students with citizen science, open astronomical data, and collaborative research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
